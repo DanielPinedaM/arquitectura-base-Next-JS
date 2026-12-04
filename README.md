@@ -374,16 +374,16 @@ Por eso, se recomienda usar herramientas de IA desde la terminal, como las de la
 ### Principales IA para Desarrollo de Software
 Esta tabla cambia mucho, para tener informacion actualizada abre este enlace de [benchmark de IA de artificial analysis](https://artificialanalysis.ai/)
 
-| Empresa ⬇️ / Plataforma ➡️  | Web                                                                                     | Desktop                                                               | Terminal / Bash / CLI                                                                  |
-| ---------------------------- | --------------------------------------------------------------------------------------- | --------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
-| Anthropic                    | [Claude Web](https://claude.ai/)                                                        | [Claude Desktop](https://youtu.be/DYwZy7VNKws?si=cXTPumpZ3Jr9rNn9)    | [Claude Code](https://youtu.be/Bf7hfpItrDk?si=wjUIcIgtDX_Loyey)                        |
-| Open AI                      | [Chat GPT](https://chatgpt.com/)                                                        | [GPT Codex Desktop](https://youtu.be/bgx8ownl3O4?si=TzbOntfYIBVN1PGU) | [Codex CLI](https://youtu.be/Ub-K1n4YYsg?si=EoIXGCzEa4ZxyRqA)                          |
-| Google                       | [Google AI Studio](https://aistudio.google.com/) / [Gemini](https://gemini.google.com/) | [Antigravity 2.0](https://antigravity.google/product/antigravity-2)   | [Antigravity CLI](https://youtu.be/bdEqIchP4x4?si=gRf6iLggXuzy_cq)                     |
-| Anomaly Innovations          | [`opencode web`](https://opencode.ai/docs/web/)                                         | [Open Code Desktop](https://youtu.be/_SVSv2Y59P0?si=LT2S0z10t1FBxlB6) | [Open Code CLI](https://youtu.be/2gO8WyctqMk?si=aNvHlf23tKfrN-Z3)                      |
-| Cursor                       | [Cursor Web](https://cursor.com/agents)                                                 | [Cursor Desktop](https://youtu.be/XWsOQTqVl0w?si=0OVGRnYSCH46v2zf)    | [Cursor CLI](https://cursor.com/es/cli)                                                |
-| xAI                          | [Grok Web](https://grok.com/)                                                           | [Grok Desktop](https://youtu.be/Soec3__wdTQ?si=DDx206q48bfzxsnU)      | [Grok Build](https://youtu.be/ya35W4R6wU0?si=dBaoGmGGCdnOtKJx)                         |
-| Basic Technology Research Co | [DeepSeek Web](https://chat.deepseek.com/)                                              | [DeepSeek Desktop](https://www.deepseek.com/en/download/)             | [DeepCode CLI](https://api-docs.deepseek.com/quick_start/agent_integrations/deepcode/) |
-| Microsoft                    | [GitHub Copilot web](https://github.com/copilot)                                        | [GitHub Copilot Desktop](https://youtu.be/qGXVeWw7vz8)                | [GitHub Copilot CLI](https://youtu.be/SmQE6HazA38)                                     |
+| Empresa ⬇️ / Plataforma ➡️  | Web                                                                                     | Desktop                                                                       | Terminal / Bash / CLI                                                                  |
+| ---------------------------- | --------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
+| Anthropic                    | [Claude Web](https://claude.ai/)                                                        | [Claude Desktop](https://youtu.be/DYwZy7VNKws?si=cXTPumpZ3Jr9rNn9)            | [Claude Code](https://youtu.be/Bf7hfpItrDk?si=wjUIcIgtDX_Loyey)                        |
+| Open AI                      | [Chat GPT](https://chatgpt.com/)                                                        | [GPT Codex Desktop](https://youtu.be/bgx8ownl3O4?si=TzbOntfYIBVN1PGU)         | [Codex CLI](https://youtu.be/Ub-K1n4YYsg?si=EoIXGCzEa4ZxyRqA)                          |
+| Google                       | [Google AI Studio](https://aistudio.google.com/) / [Gemini](https://gemini.google.com/) | [Antigravity 2.0](https://antigravity.google/product/antigravity-2)           | [Antigravity CLI](https://youtu.be/bdEqIchP4x4?si=gRf6iLggXuzy_cq)                     |
+| Anomaly Innovations          | [`opencode web`](https://opencode.ai/docs/web/)                                         | [Open Code Desktop](https://youtu.be/_SVSv2Y59P0?si=LT2S0z10t1FBxlB6)         | [Open Code CLI](https://youtu.be/2gO8WyctqMk?si=aNvHlf23tKfrN-Z3)                      |
+| Cursor                       | [Cursor Web](https://cursor.com/agents)                                                 | [Cursor Desktop](https://youtu.be/XWsOQTqVl0w?si=0OVGRnYSCH46v2zf)            | [Cursor CLI](https://cursor.com/es/cli)                                                |
+| xAI (Grok)                   | [Grok Web](https://grok.com/)                                                           | [Grok Build (Grok Desktop)](https://youtu.be/Soec3__wdTQ?si=DDx206q48bfzxsnU) | [Grok Build TUI](https://youtu.be/ya35W4R6wU0?si=dBaoGmGGCdnOtKJx)                     |
+| Basic Technology Research Co | [DeepSeek Web](https://chat.deepseek.com/)                                              | [DeepSeek Desktop](https://www.deepseek.com/en/download/)                     | [DeepCode CLI](https://api-docs.deepseek.com/quick_start/agent_integrations/deepcode/) |
+| Microsoft                    | [GitHub Copilot web](https://github.com/copilot)                                        | [GitHub Copilot Desktop](https://youtu.be/qGXVeWw7vz8)                        | [GitHub Copilot CLI](https://youtu.be/SmQE6HazA38)                                     |
 
 #### ✏️ Edición de Código
 Este proyecto esta configurado para usar IA de pago y desde la terminal. **NO** sirve si usas IA gratis o desde una pagina web, porque estan limitadas.
@@ -399,78 +399,6 @@ Este proyecto esta configurado para usar IA de pago y desde la terminal. **NO** 
   * Capacidad para realizar cambios respetando la arquitectura del proyecto.
 
   * Uso de Skills y MCP para reducir las _alucinaciones_ de la IA, permitiéndole a la IA consultar documentación oficial actualizada y seguir buenas prácticas.
-
-## Instalaciones Recomendadas
-Son opcionales. Puedes ejecutar el proyecto sin ellas, pero te ayudarán a programar mejor.
-
-### Herdr (Multiplexor de Terminales de IA)
-Permite organizar varias terminales con agentes de IA en pestañas y ventanas, evitando tener múltiples terminales independientes abiertas.
-
-Tambien sirve alternativas como:
-
-- [Orca](https://youtu.be/ze7AgvWfRwM?si=MnVb42vL8hfvD1KO)
-
-- [T3 Code](https://youtu.be/dxTdFiE-dQI?si=c9GXSbL9drx0dC1C)
-
-[Click aqui para aprender Herdr](https://youtu.be/VQ-swm4PQQU)
-
-1. Ejecutar Power Shell como administrador
-
-2. Ejecutar los siguientes comandos:
-
-```console
-powershell -c "irm https://releases.herdr.dev/app/install.ps1 | iex"
-```
-
-```console
-powershell -c "irm https://releases.herdr.dev/core/install.ps1 | iex"
-```
-
-3. Cerrar y volver abrir Power Shell como administrador
-
-4.  Si la instalacion de Herdr es correcta, al ejecutar
-
-```console
-herdr --version
-```
-
-Debe mostrar un numero con la version de Python instalada
-
-5. Instalar skill de herdr
-
-```console
-npx skills add https://github.com/herdrdev/herdr --skill herdr
-```
-
-6. La terminal hace las siguientes preguntas:
-
-* ¿Para que IA instalar la skill?
-Seleccionar Claude Code o el Harness de IA que uses
-
-* ¿Cual es el alcance de la skill? (Install scope)
-Seleccionar Global
-
-7. Ejecutar tu harness de IA con todos los permisos:
-
-```console
-codex --yolo
-```
-
-```console
-claude --dangerously-skip-permissions
-```
-
-8. Al listar las skills con el comando
-
-```console
-/skills
-```
-
-Debe mostrar la skill de herdr
-
-```console
-✅ herdr    global · ~110 tokens
-```
 
 ### Python 3
 1. [Clic aqui para instalar Python 3](https://www.python.org/downloads/)
@@ -511,6 +439,78 @@ Aunque el backend del proyecto no use Python y los agentes de IA de terminal fun
 
 ```console
 python3 -c "import json; print(json.load(open('package.json'))['dependencies'])"
+```
+
+## Instalaciones Recomendadas
+Son opcionales. Puedes ejecutar el proyecto sin ellas, pero te ayudarán a programar mejor.
+
+### Herdr (Multiplexor de Terminales de IA)
+Permite organizar varias terminales con agentes de IA en pestañas y ventanas, evitando tener múltiples terminales independientes abiertas.
+
+Tambien sirve alternativas como:
+
+- [Orca](https://youtu.be/ze7AgvWfRwM?si=MnVb42vL8hfvD1KO)
+
+- [T3 Code](https://youtu.be/dxTdFiE-dQI?si=c9GXSbL9drx0dC1C)
+
+[Click aqui para aprender Herdr](https://youtu.be/VQ-swm4PQQU)
+
+1. Ejecutar Power Shell como administrador
+
+2. Ejecutar los siguientes comandos:
+
+```console
+powershell -c "irm https://releases.herdr.dev/app/install.ps1 | iex"
+```
+
+```console
+powershell -c "irm https://releases.herdr.dev/core/install.ps1 | iex"
+```
+
+3. Cerrar y volver abrir Power Shell como administrador
+
+4.  Si la instalacion de Herdr es correcta, al ejecutar
+
+```console
+herdr --version
+```
+
+Debe mostrar un numero con la version de Herdr instalada
+
+5. Instalar skill de herdr
+
+```console
+npx skills add https://github.com/herdrdev/herdr --skill herdr
+```
+
+6. La terminal hace las siguientes preguntas:
+
+* ¿Para que IA instalar la skill?
+Seleccionar Claude Code o el Harness de IA que uses
+
+* ¿Cual es el alcance de la skill? (Install scope)
+Seleccionar Global
+
+7. Ejecutar tu harness de IA con todos los permisos:
+
+```console
+codex --yolo
+```
+
+```console
+claude --dangerously-skip-permissions
+```
+
+8. Al listar las skills con el comando
+
+```console
+/skills
+```
+
+Debe mostrar la skill de herdr
+
+```console
+✅ herdr    global · ~110 tokens
 ```
 
 ### [Instalar `fnm` (Opcional)](https://github.com/Schniz/fnm)
