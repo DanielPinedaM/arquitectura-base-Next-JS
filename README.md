@@ -518,6 +518,8 @@ Debe mostrar la skill de herdr
 ### React Developer Tools
 [Clic aqui para instalar](https://chromewebstore.google.com/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi)
 
+[Tutorial](https://youtu.be/h-gqfOiZYqw?si=X2EoB0Bv4kzO6e4M)
+
 Extension de Google Chrome que sirve para:
 
 - **Inspeccionar el árbol de componentes**: ves los componentes raíz de la página y los hijos que renderizan, en vez de solo el DOM.
