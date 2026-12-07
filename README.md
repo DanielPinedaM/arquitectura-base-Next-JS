@@ -515,6 +515,21 @@ Debe mostrar la skill de herdr
 ✅ herdr    global · ~110 tokens
 ```
 
+### React Developer Tools
+[Clic aqui para instalar](https://chromewebstore.google.com/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi)
+
+Extension de Google Chrome que sirve para:
+
+- **Inspeccionar el árbol de componentes**: ves los componentes raíz de la página y los hijos que renderizan, en vez de solo el DOM.
+
+- **Ver y editar props y state en vivo**: seleccionas un componente y modificas sus valores desde el panel derecho sin tocar el código.
+
+- **Seguir la cadena de componentes padre**: con las migas de pan (breadcrumbs) ves qué componente creó al que tienes seleccionado, y así hacia arriba.
+
+- **Pasar del DOM al componente**: si inspeccionas un elemento en la pestaña Elements y luego cambias a Components, ese componente ya aparece seleccionado.
+
+- **Medir el rendimiento (Profiler)**: grabas una sesión y ves qué componentes se renderizan, cuántas veces y cuánto tardan.
+
 ### [Instalar `fnm` (Opcional)](https://github.com/Schniz/fnm)
 
 > [!NOTE]
