@@ -758,6 +758,12 @@ Sistema entrenado con datos que, dada una entrada (texto, imagen, audio), produc
 - Gemini 4 Argon (Google)
 - DeepSeek 4
 
+## Contexto
+Es lo que el modelo puede recordar de la conversación y de lo que lee: archivos, salidas de comandos, el `AGENTS.md`, las skills cargadas y las instrucciones del sistema. Su tamaño está limitado y se mide en tokens; cuando se llena, Claude Code resume (compacta) la conversación y pueden perderse instrucciones dadas al inicio.
+
+## Tokens
+Son la unidad mínima de texto que procesa un modelo de IA. El texto (una serie de caracteres) se divide en tokens, que pueden ser palabras, partes de palabras, caracteres o incluso bytes. La cantidad de caracteres que representa un token depende del modelo y del idioma: por ejemplo, en Claude Opus 5.5 un token equivale a unos 2,5 caracteres. El límite del contexto y el costo de uso se miden en tokens: cuanto más contexto procesa la IA, más tokens consume.
+
 ## Skill
 Es una carpeta cuyo archivo principal es `SKILL.md`, con instrucciones para enseñarle a la IA cómo ejecutar un proceso o darle conocimiento sobre un tema. Puede incluir archivos adicionales (scripts, plantillas, documentos de referencia).
 
