@@ -1223,12 +1223,24 @@ Permite que la IA te haga preguntas para aclarar tus objetivos y eliminar ambig�
 ```
 
 ## `zod-4`
-Esta skill está basada en [este repositorio de GitHub](https://github.com/anivar/zod-skill). Le explica a la IA:
-- ¿Dónde usar Zod? Por ejemplo, en los formularios
+Esta skill esta basada en:
+- [Este repositorio de GitHub con skill de Zod 4](https://github.com/anivar/zod-skill)
 
-- Buenas prácticas de Zod
+- Enlaces de breaking changes de Zod 4:
+  - [Changelog de Zod 4](https://zod.dev/v4/changelog)
 
-- Breaking changes de Zod 4 para escribir código de Zod actualizado
+  - [breaking changes de Zod 4](https://zod.dev/v4)
+
+  - [breaking changes de Zod 4.5](https://zod.dev/blog/zod-4-5)
+
+  - [breaking changes de Zod 4.6](https://zod.dev/blog/zod-4-6)
+
+Le explica a la IA:
+- ¿Donde usar Zod? por ejemplo en los formularios
+
+- Buenas practicas de Zod
+
+- Breaking changes de Zod 4 para escribir codigo de Zod actualizado
 
 ```console
 /zod-4 Explícame con teoría y ejemplo: esquema de Zod 4 en un formulario de Next.js con React Hook Form y zodResolver
