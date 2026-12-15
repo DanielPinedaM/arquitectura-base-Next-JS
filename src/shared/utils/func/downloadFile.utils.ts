@@ -1,4 +1,3 @@
-/* eslint-disable @typescript-eslint/no-explicit-any */
 'use client';
 import { saveAs } from 'file-saver';
 import { currentDateAndTime } from '@/shared/utils/func/luxon.utils';

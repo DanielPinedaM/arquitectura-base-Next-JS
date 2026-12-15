@@ -1,4 +1,3 @@
-/* eslint-disable @typescript-eslint/no-explicit-any */
 import ErrorToast from '@/shared/ui/overlay/toast/ErrorToast';
 import SuccessToast from '@/shared/ui/overlay/toast/SuccessToast';
 import { Options, titleCase as titleCaseNpm } from 'title-case';
