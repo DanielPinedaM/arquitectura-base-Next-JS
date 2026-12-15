@@ -21,11 +21,7 @@
     "start:test": "env-cmd -f ./environments/.env.test -- next dev -p 4100",
     "build:prod": "pnpm dlx rimraf .next && env-cmd -f ./environments/.env.production -- node --max_old_space_size=100000 ./node_modules/next/dist/bin/next build",
     "build:test": "pnpm dlx rimraf .next && env-cmd -f ./environments/.env.test -- node --max_old_space_size=100000 ./node_modules/next/dist/bin/next build",
-    "start": "next start -p 2000",
-    "lint": "eslint",
-    "format": "prettier --write .",
-    "format:check": "prettier --check .",
-    "prepare": "husky"
+    "start": "next start -p 2000"
   },
   "dependencies": {
     "@base-ui/react": "^1.8.0",
@@ -71,12 +67,6 @@
   "devDependencies": {
     "@types/node": "^26.6.2",
     "babel-plugin-react-compiler": "^1.0.0",
-    "eslint": "^10.11.0",
-    "eslint-config-next": "^16.3.5",
-    "eslint-config-prettier": "^10.1.8",
-    "husky": "^9.1.7",
-    "lint-staged": "^17.5.1",
-    "prettier": "^3.9.8",
     "typescript": "^7.0.2"
   }
 }
