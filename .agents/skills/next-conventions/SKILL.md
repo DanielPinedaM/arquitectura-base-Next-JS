@@ -3601,6 +3601,41 @@ function canEditTask(user: User, task: Task): boolean {
 }
 ```
 
+### Operador Condicional Ternario
+Prohibido anidar un operador condicional ternario dentro de otro: solo se permite un nivel, una condición con sus dos resultados. Cada ternario anidado agrega una condición que hay que recordar para saber a qué `?` pertenece cada `:`, y eso vuelve el código ilegible.
+
+**Incorrecto**
+Un ternario dentro de otro: para saber cuándo se asigna `'Usuario'` hay que recordar que `isAuthenticated` es `true` e `isAdmin` es `false`.
+
+```typescript
+const message = isAuthenticated
+  ? isAdmin
+    ? 'Administrador'
+    : 'Usuario'
+  : 'Invitado';
+```
+
+Con tres niveles, cada `:` queda todavía más lejos del `?` al que pertenece.
+
+```typescript
+const message = isAuthenticated
+  ? isAdmin
+    ? hasPermission
+      ? 'Acceso permitido'
+      : 'Sin permisos'
+    : 'Usuario'
+  : 'Invitado';
+```
+
+**Correcto:**
+Un solo ternario: una condición y sus dos resultados, sin anidación.
+
+```typescript
+const message = isAuthenticated
+  ? 'Bienvenido'
+  : 'Inicia sesión';
+```
+
 ### Reglas
 * Ningún `else` después de una rama que termina en `return` o `throw`: el código que sigue a esa rama solo se ejecuta cuando no se cumple, así que el `else` sobra y agrega un nivel de anidación.
 
