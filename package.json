@@ -2,6 +2,7 @@
   "name": "frontend-next-js",
   "version": "0.1.0",
   "private": true,
+  "type": "module",
   "packageManager": "pnpm@12.11.2",
   "devEngines": {
     "packageManager": {
@@ -11,22 +12,25 @@
     },
     "runtime": {
       "name": "node",
-      "version": "26.13.1",
+      "version": "26.15.1",
       "onFail": "download"
     }
   },
   "scripts": {
-    "start:local": "env-cmd -f ./environments/.env.localhost -- next dev -p 4100",
-    "start:prod": "env-cmd -f ./environments/.env.production -- next dev -p 4100",
-    "start:test": "env-cmd -f ./environments/.env.test -- next dev -p 4100",
-    "build:prod": "pnpm dlx rimraf .next && env-cmd -f ./environments/.env.production -- node --max_old_space_size=100000 ./node_modules/next/dist/bin/next build",
-    "build:test": "pnpm dlx rimraf .next && env-cmd -f ./environments/.env.test -- node --max_old_space_size=100000 ./node_modules/next/dist/bin/next build",
-    "start": "next start -p 2000"
+    "start:local": "pnpm typecheck --watch --preserveWatchOutput 1>&2 | env-cmd -f ./src/environments/environment.localhost.ts -- next dev -p 4101",
+    "start:prod": "pnpm typecheck --watch --preserveWatchOutput 1>&2 | env-cmd -f ./src/environments/environment.production.ts -- next dev -p 4102",
+    "start:test": "pnpm typecheck --watch --preserveWatchOutput 1>&2 | env-cmd -f ./src/environments/environment.test.ts -- next dev -p 4103",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "build:prod": "pnpm dlx rimraf .next && env-cmd -f ./src/environments/environment.production.ts -- node --max_old_space_size=100000 ./node_modules/next/dist/bin/next build",
+    "build:test": "pnpm dlx rimraf .next && env-cmd -f ./src/environments/environment.test.ts -- node --max_old_space_size=100000 ./node_modules/next/dist/bin/next build",
+    "serve:test": "env-cmd -f ./src/environments/environment.test.ts -- next start -p 2000",
+    "serve:prod": "env-cmd -f ./src/environments/environment.production.ts -- next start -p 2000"
   },
   "dependencies": {
     "@base-ui/react": "^1.8.0",
     "@hookform/error-message": "^2.0.1",
     "@hookform/resolvers": "^5.9.1",
+    "@t3-oss/env-nextjs": "^0.13.11",
     "@tailwindcss/postcss": "^4.3.3",
     "@tanstack/react-table": "^9.2.4",
     "@types/crypto-js": "^4.2.2",
